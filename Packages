@@ -14,17 +14,17 @@ SHA256: 831604d4105c72fc7dab05f93bbc7728b075c22673096a6c12c98b627a8b3d13
 
 Package: vn.dianho.phim
 Name: Phim Nhỏ
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm
 Depends: firmware (>= 6.0)
 Maintainer: DiaNho <support@localhost>
 Section: Multimedia
-Description: Xem YouTube 360p qua máy chủ Phim Nhỏ trên máy tính.
-Filename: ./phimnho_1.2.0_iphoneos-arm.deb
-Size: 24414
-MD5sum: 42b11001874ac07d12c75bef958ba7e2
-SHA1: 37b7c18f79c163c1929b33029442e1aa49641e7f
-SHA256: 149d3d1fc407a11e897f703c9eecc1a202adfc587e124b414b73cf6d5d8d13f3
+Description: Xem YouTube trực tiếp trên iPhone hoặc qua máy chủ Phim Nhỏ.
+Filename: ./phimnho_1.3.0_iphoneos-arm.deb
+Size: 28796
+MD5sum: ef33baba3513aa8dac45c2b2bc16916b
+SHA1: 7fe3687eca4bc4a5a51a83479237f1fc0f6d5f1e
+SHA256: db793a817cafb2903614652edac2796cead2ef62b8b3b3ff2b04809042ac32f2
 
 Package: vn.dianho.player
 Name: Đĩa Nhỏ
