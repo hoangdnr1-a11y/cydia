@@ -1,0 +1,19 @@
+Origin: DiaNho
+Label: DiaNho
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm
+Components: main
+Description: Kho DiaNho
+MD5sum:
+ d15cccdb10bcc437e997f85ce470dafe 1379 Packages
+ 25d86bf547acd07534f5a2724dd9e468 705 Packages.gz
+ 15b52c5845a68148bf8764c787ee5f20 814 Packages.bz2
+SHA1:
+ 5ea6a002348741c21bfb23b440e04a8ed841f573 1379 Packages
+ 929cac1055e764a346673d27ec0b14d55bc6c7e5 705 Packages.gz
+ 556379fe43476e15b082d1f9fc3425acf7acb4be 814 Packages.bz2
+SHA256:
+ ed1f94eac984133c85472bc7e01f6d0dfe4fa253ffd84a4ddd753ec05a19db38 1379 Packages
+ 961cf2c57b83946132b83a6e8ab3edc2312e35de0d78b787989d4be6028f620c 705 Packages.gz
+ ad332c4d908bca606f4ce6326da8a12d10635df2f33332f648b6ececbddaa5d4 814 Packages.bz2

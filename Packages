@@ -1,0 +1,42 @@
+Package: vn.dianho.luot
+Name: Lướt Nhỏ
+Version: 1.0.0
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Maintainer: DiaNho <support@localhost>
+Section: Multimedia
+Description: Xem video TikTok công khai qua máy chủ Lướt Nhỏ.
+Filename: ./luotnho_1.0.0_iphoneos-arm.deb
+Size: 17634
+MD5sum: 70227940b71efd6b0abaa6fb2511426b
+SHA1: 7807e343e60dd236d30c4a72c188a311bff815b2
+SHA256: 831604d4105c72fc7dab05f93bbc7728b075c22673096a6c12c98b627a8b3d13
+
+Package: vn.dianho.phim
+Name: Phim Nhỏ
+Version: 1.2.0
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Maintainer: DiaNho <support@localhost>
+Section: Multimedia
+Description: Xem YouTube 360p qua máy chủ Phim Nhỏ trên máy tính.
+Filename: ./phimnho_1.2.0_iphoneos-arm.deb
+Size: 24414
+MD5sum: 42b11001874ac07d12c75bef958ba7e2
+SHA1: 37b7c18f79c163c1929b33029442e1aa49641e7f
+SHA256: 149d3d1fc407a11e897f703c9eecc1a202adfc587e124b414b73cf6d5d8d13f3
+
+Package: vn.dianho.player
+Name: Đĩa Nhỏ
+Version: 1.8.1
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0)
+Maintainer: DiaNho <support@localhost>
+Section: Multimedia
+Description: Nghe nhạc trên iPhone với FLAC, ALAC, WAV và MP3.
+Filename: ./dianho_1.8.1_iphoneos-arm.deb
+Size: 8579920
+MD5sum: 4d8e92b03f777a4f4c2b4c398c0316a5
+SHA1: 42fa5b2790fb4369bb0b9d3e95eeec380a69466d
+SHA256: 282dd64fb4df7185c489addca433e96c16494071676063ad473e264b4e222b57
+
