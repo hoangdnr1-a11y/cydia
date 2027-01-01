@@ -28,15 +28,15 @@ SHA256: bf8e91214b77f94aea66f34949c68152c34b05b80e83a7781d5c124101333f78
 
 Package: vn.dianho.player
 Name: Đĩa Nhỏ
-Version: 1.8.2
+Version: 1.9.0
 Architecture: iphoneos-arm
 Depends: firmware (>= 6.0)
 Maintainer: DiaNho <support@localhost>
 Section: Multimedia
 Description: Nghe nhạc trên iPhone với FLAC, ALAC, WAV và MP3.
-Filename: ./dianho_1.8.2_iphoneos-arm.deb
-Size: 8580220
-MD5sum: e1a5254131e1403f9120f4575d89204f
-SHA1: beb773347ca275488182a05a6ff2a2ef3e87571a
-SHA256: 01af90580161bb0a7a52cb96924d63f4aa298225119cea87449028eb4abae216
+Filename: ./dianho_1.9.0_iphoneos-arm.deb
+Size: 8585108
+MD5sum: a9190385417da25828f6907dff0385ba
+SHA1: b230b36dc7c726e63c0b0594729ee5ab6340b3eb
+SHA256: 092b014adcf2f5098e34b0c5e18d2dc2e18702f78fc3346c3010a8d92e37ade7
 
